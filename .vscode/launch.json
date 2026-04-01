@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-SpringbootlearnApplication<springbootlearn>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.ateeksh.springbootlearn.SpringbootlearnApplication",
+            "projectName": "springbootlearn",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
